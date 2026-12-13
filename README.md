@@ -1,11 +1,17 @@
-## Heyo!
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Raydian+%F0%9F%91%8B;I+do+things+%28I+think%29&style=hero)](https://gitshine.com/widgets)
 
-[![ImRaydian's GitHub stats](https://gitshine.com/card/ImRaydian?theme=dracula&layout=compact)](https://gitshine.com/stats/ImRaydian)
+[![Profile views of ImRaydian](https://gitshine.com/views/ImRaydian?style=badge)](https://gitshine.com/widgets)
 
-[![ImRaydian's GitHub stats](https://gitshine.com/card/ImRaydian?theme=dracula&layout=languages)](https://gitshine.com/stats/ImRaydian)
+- 🔭 I'm working on stuff
+- 🌱 I'm learning Astro
+- ⚡ Fun fact: I live on earth
 
-[![ImRaydian's GitHub stats](https://gitshine.com/card/ImRaydian?theme=dracula&layout=week)](https://gitshine.com/stats/ImRaydian)
+## Tech I use
 
-I do things (I think I do at least...)
+[![Skills](https://gitshine.com/skills?i=linux,fedora,raspberrypi,python,godot,astro,javascript)](https://gitshine.com/widgets)
 
-[Check out my website for more things about me!](https://stanfoc.dev)
+## My GitHub
+
+[![ImRaydian's GitHub stats](https://gitshine.com/card/ImRaydian?theme=dracula)](https://gitshine.com/stats/ImRaydian)
+
+[![ImRaydian's GitHub badges](https://gitshine.com/badges/ImRaydian?theme=dracula)](https://gitshine.com/stats/ImRaydian#badges)
