@@ -1,6 +1,6 @@
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Raydian+%F0%9F%91%8B;I+do+things+%28I+think%29&style=hero&theme=dracula)]()
+# Hi, I'm Raydian
 
-[![Profile views of ImRaydian](https://gitshine.com/views/ImRaydian?style=badge)](https://gitshine.com/widgets)
+## I do things (I think)
 
 - 🔭 I'm working on stuff
 - 🌱 I'm learning Astro
