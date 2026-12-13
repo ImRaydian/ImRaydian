@@ -1,4 +1,4 @@
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Raydian+%F0%9F%91%8B;I+do+things+%28I+think%29&style=hero&theme=dracula)](https://gitshine.com/widgets)
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Raydian+%F0%9F%91%8B;I+do+things+%28I+think%29&style=hero&theme=dracula)]()
 
 [![Profile views of ImRaydian](https://gitshine.com/views/ImRaydian?style=badge)](https://gitshine.com/widgets)
 
@@ -8,12 +8,12 @@
 
 ## Tech I use
 
-[![Skills](https://gitshine.com/skills?i=linux,fedora,raspberrypi,python,godot,astro,javascript)](https://gitshine.com/widgets)
+[![Skills](https://gitshine.com/skills?i=linux,fedora,raspberrypi,python,godot,astro,javascript)]()
 
 ## My GitHub
 
-[![ImRaydian's GitHub stats](https://gitshine.com/card/ImRaydian?theme=dracula)](https://gitshine.com/stats/ImRaydian)
+[![ImRaydian's GitHub stats](https://gitshine.com/card/ImRaydian?theme=dracula)]()
 
-[![ImRaydian's GitHub badges](https://gitshine.com/badges/ImRaydian?theme=dracula)](https://gitshine.com/stats/ImRaydian#badges)
+[![ImRaydian's GitHub badges](https://gitshine.com/badges/ImRaydian?theme=dracula)]()
 
 [![Latest posts](https://gitshine.com/posts?feed=https%3A%2F%2Fstanfoc.dev%2Fblog%2Frss.xml&theme=dracula)](https://stanfoc.dev/blog/posts)
