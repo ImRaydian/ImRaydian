@@ -22,7 +22,3 @@ I do things (I think)
 <a href="https://stanfoc.dev/blog/posts">
 <img src="https://gitshine.com/posts?feed=https%3A%2F%2Fstanfoc.dev%2Fblog%2Frss.xml&theme=dracula" alt="Latest posts">
 </a>
-<a href="https://git.io/streak-stats">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=ImRaydian&amp;theme=dracula" alt="GitHub Streak">
-</a>
-</p>
