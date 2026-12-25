@@ -4,7 +4,6 @@ I do things (I think)
 - 🔭 I'm working on stuff™
 - 🌱 I'm learning Something
 - ⚡ Fun fact: [I love raspberry pi](https://www.raspberrypi.com/)
-- 😉 I don't use arch, *btw*
 
 [![Skills](https://gitshine.com/skills?i=linux,fedora,raspberrypi,python,godot,astro,javascript)]()
 
